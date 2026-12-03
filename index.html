@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BDA Mini Project | Sales Analysis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div><p class="eyebrow">BIG DATA ANALYTICS · MINI PROJECT</p><h1>Sales Analysis Dashboard</h1></div>
+    <button id="downloadBtn">Download CSV</button>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <label for="categoryFilter">Filter by category</label>
+      <select id="categoryFilter"><option value="All">All categories</option></select>
+      <span class="hint">Sample retail sales dataset</span>
+    </section>
+
+    <section class="metrics">
+      <article class="metric"><span>Total Revenue</span><strong id="revenue">₹0</strong><small>Sum of sales amount</small></article>
+      <article class="metric"><span>Total Orders</span><strong id="orders">0</strong><small>Transactions analyzed</small></article>
+      <article class="metric"><span>Units Sold</span><strong id="units">0</strong><small>Products purchased</small></article>
+      <article class="metric"><span>Top Category</span><strong id="topCategory">—</strong><small>Highest revenue</small></article>
+    </section>
+
+    <section class="charts">
+      <article class="panel"><div class="panel-heading"><h2>Monthly Revenue</h2><span>Trend analysis</span></div><canvas id="monthlyChart" height="250"></canvas></article>
+      <article class="panel"><div class="panel-heading"><h2>Revenue by Category</h2><span>Category comparison</span></div><canvas id="categoryChart" height="250"></canvas></article>
+    </section>
+
+    <section class="panel insight-panel"><h2>Business Insights</h2><p id="insights">Insights will appear here.</p></section>
+    <p class="footer">BDA Mini-Project · Front-end demonstration using sample data</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
